@@ -2,7 +2,6 @@
 
 An independent web application demonstrating how software could support a robotic concrete-printing fleet. All machine readings, project records and operating thresholds are illustrative, not Simpliforge operational data. No hardware is controlled.
 
-## Run locally (recommended for interview)
 Install Python 3.10+ and run:
 ```sh
 python -m venv .venv
