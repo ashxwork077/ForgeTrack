@@ -26,7 +26,7 @@ python -m http.server 8080 --directory dist
 ```
 Open http://127.0.0.1:8080. This mode runs the same simulation in the browser and stores state in localStorage. The hosted static site uses browser mode, not WebSockets or SQLite.
 
-## Interview demo
+## Demo For running
 1. Open Command Center, select FT-01.
 2. Observe live pressure, temperature, project progress, and digital twin.
 3. Click **Simulate fault → Nozzle blockage**. Pressure rises above its synthetic threshold, flow drops, the health score falls, the twin turns red, and a critical alert is created.
