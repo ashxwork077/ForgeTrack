@@ -2,6 +2,14 @@
 
 An independent web application demonstrating how software could support a robotic concrete-printing fleet. All machine readings, project records and operating thresholds are illustrative, not Simpliforge operational data. No hardware is controlled.
 
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](https://forgetrack077.netlify.app)
+
+**[Launch ForgeTrack ↗](https://forgetrack077.netlify.app)**
+
+The hosted demo runs simulated printer telemetry in the browser.
+
 Install Python 3.10+ and run:
 ```sh
 python -m venv .venv
