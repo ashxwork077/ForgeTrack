@@ -1,6 +1,6 @@
 # ForgeTrack — Industrial 3D printing operations prototype
 
-An independent web application demonstrating how software could support a robotic concrete-printing fleet. All machine readings, project records and operating thresholds are illustrative, not Simpliforge operational data. No hardware is controlled.
+An independent web application demonstrating how software could support a robotic concrete-printing fleet. All machine readings, project records and operating thresholds are illustrative, 
 
 ## Live Demo
 
